@@ -1,1 +1,1 @@
-Hello from Branch 1
+This is sample file
